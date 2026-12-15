@@ -1,10 +1,10 @@
 {
   "title": "South African fuel price forecast (latest)",
-  "updated": "2026-12-15T07:28:25+02:00",
-  "data_date": "2026-12-11",
+  "updated": "2026-12-15T11:51:26+02:00",
+  "data_date": "2026-12-14",
   "window": {
     "start": "2026-11-27",
-    "end": "2026-12-11"
+    "end": "2026-12-14"
   },
   "current_prices_effective": "2026-12-02",
   "change_expected_on": "2027-01-06",
@@ -14,81 +14,81 @@
     "inland": "Gauteng, zone 9C",
     "coastal": "coastal zone 1A"
   },
-  "rand_per_us_dollar": 17.5318,
+  "rand_per_us_dollar": 17.575,
   "fuels": {
     "petrol_93": {
       "name": "Petrol 93 (ULP 93)",
       "price_type": "pump price",
-      "expected_change_c": -161.431,
-      "from_product_prices_c": -201.131,
-      "from_exchange_rate_c": 39.7,
+      "expected_change_c": -151.649,
+      "from_product_prices_c": -192.388,
+      "from_exchange_rate_c": 40.739,
       "inland": {
         "current_c": 2635,
-        "expected_c": 2473.569
+        "expected_c": 2483.351
       },
       "coastal": {
         "current_c": 2548,
-        "expected_c": 2386.569
+        "expected_c": 2396.351
       }
     },
     "petrol_95": {
       "name": "Petrol 95 (ULP 95)",
       "price_type": "pump price",
-      "expected_change_c": -169.876,
-      "from_product_prices_c": -210.417,
-      "from_exchange_rate_c": 40.54,
+      "expected_change_c": -160.523,
+      "from_product_prices_c": -202.111,
+      "from_exchange_rate_c": 41.588,
       "inland": {
         "current_c": 2672,
-        "expected_c": 2502.124
+        "expected_c": 2511.477
       },
       "coastal": {
         "current_c": 2585,
-        "expected_c": 2415.124
+        "expected_c": 2424.477
       }
     },
     "diesel_500ppm": {
       "name": "Diesel 500ppm (0.05% sulphur)",
       "price_type": "wholesale price",
-      "expected_change_c": -266.715,
-      "from_product_prices_c": -323.595,
-      "from_exchange_rate_c": 56.88,
+      "expected_change_c": -270.885,
+      "from_product_prices_c": -328.958,
+      "from_exchange_rate_c": 58.073,
       "inland": {
         "current_c": 3037.48,
-        "expected_c": 2770.765
+        "expected_c": 2766.595
       },
       "coastal": {
         "current_c": 2950.28,
-        "expected_c": 2683.565
+        "expected_c": 2679.395
       }
     },
     "diesel_50ppm": {
       "name": "Diesel 50ppm (0.005% sulphur)",
       "price_type": "wholesale price",
-      "expected_change_c": -298.826,
-      "from_product_prices_c": -355.966,
-      "from_exchange_rate_c": 57.14,
+      "expected_change_c": -302.483,
+      "from_product_prices_c": -360.807,
+      "from_exchange_rate_c": 58.324,
       "inland": {
         "current_c": 3065.88,
-        "expected_c": 2767.054
+        "expected_c": 2763.397
       },
       "coastal": {
         "current_c": 2978.68,
-        "expected_c": 2679.854
+        "expected_c": 2676.197
       }
     },
     "paraffin": {
       "name": "Illuminating paraffin",
       "price_type": "wholesale price",
-      "expected_change_c": -353.487,
-      "from_product_prices_c": -408.076,
-      "from_exchange_rate_c": 54.589,
+      "expected_change_c": -354.96,
+      "from_product_prices_c": -410.686,
+      "from_exchange_rate_c": 55.726,
       "inland": {
         "current_c": 2395.768,
-        "expected_c": 2042.281
+        "expected_c": 2040.808
       },
       "coastal": {
         "current_c": 2290.368,
-        "expected_c": 1936.881
+        "expected_c": 1935.408
       }
     }
   },
@@ -96,7 +96,7 @@
   "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "credit": "SA Local Info, https://salocal.info/fuel-price-data/",
   "sources": {
-    "cef_daily_report": "https://cefgroup.co.za/wp-content/uploads/2026/12/Daily-11-12-2026.pdf",
+    "cef_daily_report": "https://cefgroup.co.za/wp-content/uploads/2026/12/Daily-14-12-2026.pdf",
     "official_prices": "https://www.dmpr.gov.za/API/Evotiva-UserFiles/FileActionsServices/DownloadFile?ItemId=3571&ModuleId=2305&TabId=154"
   }
 }
